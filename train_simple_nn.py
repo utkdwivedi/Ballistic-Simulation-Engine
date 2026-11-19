@@ -66,7 +66,7 @@ def main():
     train_ds = BallisticPINNDataset(train_dir, normalize=True)
     val_ds = BallisticPINNDataset(val_dir, normalize=True)
     
-    # Subset to demonstrate architecture quickly
+    # Subset to demonstrate the architecture quickly
     from torch.utils.data import Subset
     train_ds = Subset(train_ds, range(min(50000, len(train_ds))))
     val_ds = Subset(val_ds, range(min(10000, len(val_ds))))
