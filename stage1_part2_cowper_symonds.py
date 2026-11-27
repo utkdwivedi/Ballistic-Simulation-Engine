@@ -1,5 +1,5 @@
 """
-DMSRDE Ballistic Simulation — Part 2: Cowper-Symonds Model
+Part 2: Cowper-Symonds Model
 
 CANONICAL SOURCE for CS DIF. The Numba scalar kernel `_cs_dif_scalar`
 is the SINGLE implementation. simulation.py imports it directly.
